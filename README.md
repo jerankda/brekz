@@ -111,13 +111,7 @@ React (Zustand stores)  <--invoke/listen-->  Rust (Tauri commands)  <--HTTP/SSE-
 - Light mode
 - Message search across conversations
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=jerankda/brekz&type=Date&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=jerankda/brekz&type=Date" />
-    <img src="https://api.star-history.com/svg?repos=jerankda/brekz&type=Date" alt="Star History Chart" />
-  </picture>
-</p>
+
 
 ## License
 
